@@ -1,0 +1,46 @@
+Top 15 Neighborhoods by 311 Step Tickets:
+         neighborhood  income_group  tickets
+    South Side Slopes  Lower Income      421
+    South Side Slopes Middle Income      304
+            Beechview Middle Income      218
+   Marshall-Shadeland  Lower Income      193
+          Perry South  Lower Income      173
+          Perry North Higher Income      172
+           Greenfield Middle Income      161
+            Brookline Middle Income      155
+      Stanton Heights Higher Income      137
+             Fineview  Lower Income      123
+              Carrick  Lower Income      122
+Spring Hill-City View  Lower Income      106
+     Duquesne Heights Higher Income       98
+          Polish Hill  Lower Income       98
+            Overbrook Higher Income       97
+
+
+
+Closed                     4662
+Open                        408
+In Progress                  99
+Closed (Duplicate)            8
+Open (Duplicate)              7
+New                           4
+In Progress (Duplicate)       1
+Closed(Duplicate)             1
+
+count    572.000000
+mean       5.559441
+std        2.888160
+min        1.000000
+25%        3.000000
+50%        6.000000
+75%        8.000000
+max       10.000000
+
+
+income_group  req_type                                           
+Higher Income Blocked       571       3.3         21.1      152.7
+              Repair        520      17.7        448.2      794.2
+Lower Income  Blocked      1509       1.9         18.0      106.5
+              Repair        926      22.1        175.8      569.6
+Middle Income Blocked       819       4.3         13.9       77.0
+              Repair        789      18.3        125.9      558.2
