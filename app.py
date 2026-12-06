@@ -5,9 +5,8 @@ import leafmap.foliumap as leafmap
 import pandas as pd
 import streamlit as st
 
-# =============================================================================
-# PAGE SETUP & CONSTANTS
-# =============================================================================
+
+# PAGE SETUP
 st.set_page_config(
     page_title="Understanding Public Staircase Mobility in Pittsburgh",
     layout="wide",
