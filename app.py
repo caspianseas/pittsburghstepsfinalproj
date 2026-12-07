@@ -255,8 +255,8 @@ with tab_viz:
     # VIEW 2: NEIGHBORHOOD COMPARISON (PERRY SOUTH VS. PERRY NORTH)
     else:
         all_hoods = sorted(tickets["neighborhood"].dropna().unique().tolist())
-        default_a = "Perry South" if "Perry South" in all_hoods else all_hoods[0]
-        default_b = "Perry North" if "Perry North" in all_hoods else all_hoods[-1]
+        default_a = "Terrace Village" if "Terrace Village" in all_hoods else all_hoods[0]
+        default_b = "Beechview" if "Beechview" in all_hoods else all_hoods[-1]
 
         col_a, col_b = st.columns(2)
         with col_a:
@@ -327,6 +327,14 @@ with tab_viz:
             render_hood_panel(hood_a)
         with col_b:
             render_hood_panel(hood_b)
+
+            st.info(
+            "**Terrace Village vs. Beechview:** Both neighborhoods have around the same number of"
+            "of staircases (44 vs. 41), yet higher-income Beechview ($70,218 median income) logs "
+            "more than triple the 311 requests per stair (5.32 vs. 1.48) compared to Terrace Village "
+            "($30,436). In addition, 90.8% of Terrace Village's tickets are for blocked steps and "
+            "47.7% of its flights lack a priority score. "
+        )
 
 
 
