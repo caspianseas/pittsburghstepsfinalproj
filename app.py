@@ -328,7 +328,7 @@ with tab_viz:
         with col_b:
             render_hood_panel(hood_b)
 
-            st.info(
+        st.info(
             "**Terrace Village vs. Beechview:** Both neighborhoods have around the same number of"
             "of staircases (44 vs. 41), yet higher-income Beechview ($70,218 median income) logs "
             "more than triple the 311 requests per stair (5.32 vs. 1.48) compared to Terrace Village "
@@ -361,7 +361,15 @@ with tab_findings:
         "rates of complaints per staircase (5.00 vs. 5.07). When you break each ticket down by type "
         "(i.e., repair vs. blockage), there is a notable difference: 62% of 311 requests in lower-income" \
         " neighborhoods are for blocked steps, vs. 50.9% in middle- and higher-income neighborhoods. " \
-        "This could be representative of staircase maintenance looking different between neighborhoods."
+        "This could be representative of staircase maintenance looking different between neighborhoods."/dataclean
+
+        st.markdown(
+        "There are certainly some exceptions to the above, such as when comparing **Terrace Village** ($30,436 median income; 44 "
+        "stairs; 65 tickets; 90.8% blocked) with **Beechview** ($70,218 median income; 41 stairs; "
+        "218 tickets; 62.4% blocked). despite having similar numbers of stairs, Terrace Village has far "
+        "fewer 311 tickets, and a much higher percentage of them are for blocked steps."
+       
+        )
 
     )
         st.markdown(
