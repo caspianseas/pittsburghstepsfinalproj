@@ -361,7 +361,8 @@ with tab_findings:
         "rates of complaints per staircase (5.00 vs. 5.07). When you break each ticket down by type "
         "(i.e., repair vs. blockage), there is a notable difference: 62% of 311 requests in lower-income" \
         " neighborhoods are for blocked steps, vs. 50.9% in middle- and higher-income neighborhoods. " \
-        "This could be representative of staircase maintenance looking different between neighborhoods."/dataclean
+        "This could be representative of staircase maintenance looking different between neighborhoods."\
+    )
 
         st.markdown(
         "There are certainly some exceptions to the above, such as when comparing **Terrace Village** ($30,436 median income; 44 "
@@ -369,9 +370,9 @@ with tab_findings:
         "218 tickets; 62.4% blocked). despite having similar numbers of stairs, Terrace Village has far "
         "fewer 311 tickets, and a much higher percentage of them are for blocked steps."
        
-        )
-
     )
+
+    
         st.markdown(
         "In the end, it turns out that, while the lack of data is an issue, it’s more how that data is " \
         "separated that causes conflict. Linking 311 requests directly to the stairs they pertain to " \
