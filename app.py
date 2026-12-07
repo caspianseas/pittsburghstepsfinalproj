@@ -8,7 +8,7 @@ import streamlit as st
 
 # PAGE SETUP
 st.set_page_config(
-    page_title="Understanding Public Staircase Mobility in Pittsburgh",
+    page_title="Understanding City Steps and Mobility in Pittsburgh",
     layout="wide",
 )
 
@@ -73,7 +73,7 @@ def add_stair_lines(feature_group, steps_df):
 
 
 tracts, steps, tickets = load_data()
-st.title("Understanding Public Staircase Mobility in Pittsburgh")
+st.title("Understanding City Steps and Mobility in Pittsburgh")
 
 (
     tab_home,
@@ -133,7 +133,7 @@ with tab_context:
         st.markdown(
         "Maintaining more than 1,100 public staircase segments is an incredible challenge. While "
         "the City of Pittsburgh created a City Steps Plan in 2018 to finally tackle much needed repairs, and also"
-        f"maintains a separate [ArcGIS Closed Steps Dashboard]({DOMI_DASHBOARD_URL}), the "
+        f" maintains a separate [ArcGIS Closed Steps Dashboard]({DOMI_DASHBOARD_URL}), the "
         "the information residents need is spread across many different places and is more often than not incomplete. "
         "The City Steps Plan assigned priority scores, i.e scores that sum up how much a stair is in need of repair (based on factors like condition, transit access, and detour distance,) but they are missing for nearly half the network, and 311 requests "
         "are not linked directly to individual staircase IDs, instead going off of coordinates."
@@ -189,16 +189,16 @@ with tab_data:
 
 
 
-# TAB 5: DATA VISUALIZATION
+# TAB 4: DATA VISUALIZATION
 with tab_viz:
     view = st.radio(
         "Select Map View",
-        ["Citywide Inventory & Data Gaps", "Neighborhood Comparison (311)"],
+        ["Map of all Staircases", "Neighborhood Comparison (311)"],
         horizontal=True,
     )
 
-    # VIEW 1: CITYWIDE INVENTORY & DATA GAPS
-    if view == "Citywide Inventory & Data Gaps":
+    # VIEW 1: Map of all Staircases
+    if view == "Map of all Staircases":
         ctrl1, ctrl2 = st.columns(2)
         with ctrl1:
             selected_incomes = st.multiselect(
@@ -329,16 +329,16 @@ with tab_viz:
             render_hood_panel(hood_b)
 
         st.info(
-            "**Terrace Village vs. Beechview:** Both neighborhoods have around the same number of"
-            "of staircases (44 vs. 41), yet higher-income Beechview ($70,218 median income) logs "
-            "more than triple the 311 requests per stair (5.32 vs. 1.48) compared to Terrace Village "
-            "($30,436). In addition, 90.8% of Terrace Village's tickets are for blocked steps and "
+            "**Terrace Village vs. Beechview:** Both neighborhoods have around the same number " \
+            "of staircases (44 vs. 41), yet higher-income Beechview ($70,218 median income) logs " \
+            "more than triple the 311 requests per stair (5.32 vs. 1.48) compared to Terrace Village " \
+            "($30,436). In addition, 90.8% of Terrace Village's tickets are for blocked steps and " \
             "47.7% of its flights lack a priority score. "
         )
 
 
 
-# TAB 6: FINDINGS
+# TAB 5: FINDINGS
 with tab_findings:
     col1, col2 = st.columns([2, 1])
 
@@ -365,14 +365,12 @@ with tab_findings:
     )
 
         st.markdown(
-        "There are certainly some exceptions to the above, such as when comparing **Terrace Village** ($30,436 median income; 44 "
-        "stairs; 65 tickets; 90.8% blocked) with **Beechview** ($70,218 median income; 41 stairs; "
+        "There are certainly some exceptions to the above, such as when comparing Terrace Village ($30,436 median income; 44 "
+        "stairs; 65 tickets; 90.8% blocked) with Beechview ($70,218 median income; 41 stairs; "
         "218 tickets; 62.4% blocked). despite having similar numbers of stairs, Terrace Village has far "
         "fewer 311 tickets, and a much higher percentage of them are for blocked steps."
        
     )
-
-    
         st.markdown(
         "In the end, it turns out that, while the lack of data is an issue, it’s more how that data is " \
         "separated that causes conflict. Linking 311 requests directly to the stairs they pertain to " \
